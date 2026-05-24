@@ -1,0 +1,89 @@
+# .gitignore para ConexxionMITM
+# Ignorar artefactos de Android, salidas de herramientas y datos temporales
+
+########################
+# Android / APK files
+########################
+*.apk
+*.apks
+*.apkm
+*.aab
+*.idsig
+*.keystore
+*.jks
+
+# Carpetas o salidas de extracción/reconstrucción
+/bbva_extracted/
+/bbva_signed/
+/bbva_tar_extracted/
+/decoded_base/
+/build/
+/original/
+/kotlin/
+
+########################
+# Datos y logs (montados por docker-compose)
+########################
+# La carpeta ./data se usa como volumen; no queremos subir logs ni certificados privados
+/data/
+*.mitm
+*.traffic
+traffic*.mitm
+*.0
+coenxion*
+restaurar_internet_normal.bat
+*.jar
+*.zip
+########################
+# Herramientas, caches y logs
+########################
+logs/
+*.log
+*.logcat
+*.tmp
+*.temp
+bbva*
+########################
+# IDE / Editor
+########################
+.idea/
+.vscode/
+*.iml
+/.gradle/
+/.settings/
+local.properties
+
+########################
+# Sistema y metadatos
+########################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+########################
+# Certificados y llaves sensibles
+########################
+*.pem
+*.crt
+*.cer
+*.key
+*.p12
+*.pfx
+
+########################
+# Archivos de entorno / secretos
+########################
+.env
+.env.*
+secrets.yml
+
+########################
+# Otros temporales comunes
+########################
+__pycache__/
+*.py[cod]
+*.swp
+*.swo
+
+# Si necesitas incluir un fichero de ejemplo (por ejemplo `data/.gitkeep`), crea explícitamente ese fichero y elimina la línea que ignora /data/ arriba.
+
